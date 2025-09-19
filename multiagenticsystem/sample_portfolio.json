@@ -1,0 +1,17 @@
+[
+  {
+    "symbol": "AAPL",
+    "quantity": 10,
+    "average_price": 150.0
+  },
+  {
+    "symbol": "TSLA",
+    "quantity": 5,
+    "average_price": 200.0
+  },
+  {
+    "symbol": "MSFT",
+    "quantity": 15,
+    "average_price": 300.0
+  }
+]

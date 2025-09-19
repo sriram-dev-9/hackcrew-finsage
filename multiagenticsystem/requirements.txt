@@ -1,0 +1,46 @@
+# Multi-Agent Stock Consultant System
+# Modern dependencies for portfolio analysis and recommendations
+
+# Core framework
+langgraph>=0.4.8
+langchain>=0.3.25
+langchain-core>=0.3.65
+langchain-google-genai>=1.0.0
+
+# Data sources and APIs
+finnhub-python>=2.4.23
+yfinance>=0.2.63
+requests>=2.32.4
+aiohttp>=3.11.11
+
+# Data processing
+pandas>=2.3.0
+numpy>=2.3.0
+scipy>=1.11.0
+
+# Technical analysis
+ta>=0.10.2
+plotly>=5.17.0
+matplotlib>=3.8.0
+
+# Database and persistence
+sqlalchemy>=2.0.0
+
+# Configuration and environment
+pydantic>=2.11.7
+pydantic-settings>=2.6.0
+python-dotenv>=1.1.0
+pyyaml>=6.0.1
+
+# Utilities
+click>=8.1.7
+rich>=13.7.0
+python-dateutil>=2.8.2
+pytz>=2023.3
+
+# Development and testing
+pytest>=7.4.0
+pytest-asyncio>=0.21.0
+
+# Performance monitoring
+psutil>=5.9.0
